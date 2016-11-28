@@ -9,4 +9,4 @@ Badger is still in pre-release, and even if you get this code to run correctly, 
 ***
 
 # How to contribute
-Visit our [setup page]() to learn how to contribute
+Visit our [setup page](https://github.com/SelectiveAlso/badger/wiki/Setup) to learn how to contribute
